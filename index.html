@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Metis — an AI workbench, not another chat app</title>
-  <meta name="description" content="Metis is a local-first AI workbench that lets you route work to the right model, compare answers side by side, and use role-based assistants that tell you what they don't know. Bring your own API key — no lock-in." />
+  <meta name="description" content="Metis is a local-first AI workbench: compare models side by side, use role-based assistants, bring your own API key. No lock-in." />
   <meta name="robots" content="index, follow" />
 
   <link rel="canonical" href="https://metis.aedininsight.com/" />
@@ -13,15 +13,18 @@
   <meta property="og:url" content="https://metis.aedininsight.com/" />
   <meta property="og:title" content="Metis — an AI workbench, not another chat app" />
   <meta property="og:description" content="Route work to the right model, compare answers side by side, and use role-based assistants that tell you what they don't know. Bring your own API key — no lock-in." />
-  <meta property="og:image" content="https://metis.aedininsight.com/favicon.svg" />
+  <meta property="og:image" content="https://metis.aedininsight.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Metis — an AI workbench, not another chat app" />
   <meta name="twitter:description" content="Route work to the right model, compare answers side by side, and use role-based assistants that tell you what they don't know." />
-  <meta name="twitter:image" content="https://metis.aedininsight.com/favicon.svg" />
+  <meta name="twitter:image" content="https://metis.aedininsight.com/og-image.png" />
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -216,10 +219,33 @@
       display: none;
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Metis",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://metis.aedininsight.com/",
+  "description": "Local-first AI workbench for comparing models side by side with role-based assistants and bring-your-own API key.",
+  "publisher": {
+    "@id": "https://aedininsight.com/#organization"
+  }
+}
+  </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RZD0YCC6QE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RZD0YCC6QE');
+</script>
 </head>
 <body>
 
   <div class="wrap">
+    <nav aria-label="Aedin sites"><a href="https://aedininsight.com/">Fractional CTO services</a> · <a href="https://aedininsight.info/">Governed AI systems proof</a> · <a href="https://works.aedininsight.com/">Aedin Works products</a></nav>
     <header>
       <div class="mark">✦</div>
       <h1>Metis</h1>
@@ -234,7 +260,7 @@
       </p>
     <p><a href="https://calendly.com/aedificationis/meeting-with-michael-morales?utm_source=metis&utm_medium=header" target="_blank" rel="noopener noreferrer">Built by Aedin Insight — book a 15-minute call</a></p>
     </header>
-
+    <main>
     <section class="features">
       <h2>What it does</h2>
       <div class="feature-grid">
@@ -269,21 +295,23 @@
         out when it's ready.
       </p>
       <form id="waitlist-form" action="https://formspree.io/f/mzebkogw" method="POST">
-        <input type="email" name="email" placeholder="you@example.com" required />
+        <label for="waitlist-email" style="position:absolute;left:-9999px">Email address</label>
+        <input id="waitlist-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
         <button type="submit">Request access</button>
       </form>
-      <p id="form-error">Something went wrong — please try again in a moment.</p>
+      <p id="form-error" role="alert" aria-live="polite">Something went wrong — please try again in a moment.</p>
       <p class="fine-print">No spam. A handful of updates as things ship.</p>
       <p>Evaluating AI for your firm? <a href="https://calendly.com/aedificationis/meeting-with-michael-morales?utm_source=metis&utm_medium=access" target="_blank" rel="noopener noreferrer">Book a 15-minute call</a> with Michael Morales, principal of Aedin Insight.</p>
     </section>
+    </main>
 
     <footer>
-      Metis — built by <a href="https://aedininsight.com">Aedin Insight</a> · <a href="https://works.aedininsight.com">Aedin Works</a>
+      Metis — built by <a href="https://aedininsight.com">Aedin Insight</a> · <a href="https://works.aedininsight.com">Aedin Works</a> · <a href="https://aedininsight.info/">Governed AI systems proof</a>
     </footer>
   </div>
 
   <div id="thanks-overlay">
-    <div id="thanks-modal">
+    <div id="thanks-modal" role="status" aria-live="polite">
       <div class="mark">✦</div>
       <h3>You're on the list</h3>
       <p>We'll reach out when early access opens.</p>
